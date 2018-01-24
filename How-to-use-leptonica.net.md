@@ -6,3 +6,6 @@
 ![Set to include](https://github.com/tvn-cosine/leptonica.net/blob/master/wiki/includeFiles.png)
  
 ## To understand how the Leptonica api works visit these links:
+
+[http://www.leptonica.com/](http://www.leptonica.com/)
+
