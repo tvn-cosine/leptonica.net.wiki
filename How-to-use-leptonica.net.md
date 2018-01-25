@@ -6,9 +6,19 @@
 ![Set to include](https://github.com/tvn-cosine/leptonica.net/blob/master/wiki/includeFiles.png)
 
 ## |!NOTE!|
-Pix functions are implemented as c# extension methods. I.e.  If you require a method that were located in the Pix5.c file on original C library, you need to include Pix5 namespace when using wrapper.
-'''
+Pix functions are implemented as c# extension methods. I.e.  If you require a method that were located in the Pix5.c file on original C library, you need to class static Pix5 or use extension.
+```c#
+string inputFile = "./test.jpg";
+int width = 300;
+int height = 200;
 
+Pix pix = Pix.Read(inputFile);  
+Pix resized = Pix5.pixResizeToMatch(pix, null, width, height); // <- Normal static call
+// or
+pix.pixResizeToMatch(null, width, height); // <- Methods implemented as extension methods
+pix.Dispose();
+resized.Dispose();
+```
 This is to keep similarity between how the C files are organized and this wrapper.
 Please use this source repository to understand the layout.
 [https://github.com/DanBloomberg/leptonica/tree/master/src](https://github.com/DanBloomberg/leptonica/tree/master/src)
