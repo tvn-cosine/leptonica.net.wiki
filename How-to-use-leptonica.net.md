@@ -6,7 +6,9 @@
 ![Set to include](https://github.com/tvn-cosine/leptonica.net/blob/master/wiki/includeFiles.png)
 
 ## |!NOTE!|
-Pix functions are implemented as c# extension methods.  
+Pix functions are implemented as c# extension methods. I.e.  If you require a method that were located in the Pix5.c file on original C library, you need to include Pix5 namespace when using wrapper.
+'''
+
 This is to keep similarity between how the C files are organized and this wrapper.
 Please use this source repository to understand the layout.
 [https://github.com/DanBloomberg/leptonica/tree/master/src](https://github.com/DanBloomberg/leptonica/tree/master/src)
