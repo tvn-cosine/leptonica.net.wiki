@@ -6,7 +6,7 @@
 ![Set to include](https://github.com/tvn-cosine/leptonica.net/blob/master/wiki/includeFiles.png)
 
 ## |!NOTE!|
-Pix functions are implemented as c# extension methods. I.e.  If you require a method that were located in the Pix5.c file on original C library, you need to class static Pix5 or use extension.
+Leptonica functions are implemented as c# extension methods. I.e.  If you require a method that were located in the Pix5.c file on original C library, you need to class static Pix5 or use extension.
 ```c#
 string inputFile = "./test.jpg";
 int width = 300;
