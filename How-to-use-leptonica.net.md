@@ -4,7 +4,13 @@
 1. Download nuget from [leptonica.net](https://www.nuget.org/packages/leptonica.net/)
 2. Ensure the dll's are set to CopyToOutputDirectory as below
 ![Set to include](https://github.com/tvn-cosine/leptonica.net/blob/master/wiki/includeFiles.png)
- 
+
+## |!NOTE!|
+Pix functions are implemented as c# extension methods.  
+This is to keep similarity between how the C files are organized and this wrapper.
+Please use this source repository to understand the layout.
+[https://github.com/DanBloomberg/leptonica/tree/master/src](https://github.com/DanBloomberg/leptonica/tree/master/src)
+
 ## To understand how the Leptonica api works visit these links:
 
 [http://www.leptonica.com/](http://www.leptonica.com/)
